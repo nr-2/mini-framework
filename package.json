@@ -1,0 +1,19 @@
+{
+  "name": "mini-framework",
+  "version": "1.0.0",
+  "description": "A lightweight JavaScript framework with Virtual DOM, State Management, Event Delegation and Routing",
+  "main": "framework/index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "framework",
+    "virtual-dom",
+    "state-management",
+    "router",
+    "todomvc"
+  ],
+  "author": "nor",
+  "license": "MIT"
+}
